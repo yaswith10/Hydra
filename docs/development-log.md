@@ -1,6 +1,10 @@
 # Hydra Development Log
 
-This document records Hydra's day-to-day engineering progress, implementation decisions, debugging work, and planned improvements. Entries are organized by development date.\
+This document records Hydra's day-to-day engineering progress, implementation decisions, debugging work, and planned improvements. Entries are organized by development date.
+
+## 10-12-2026
+* Today used LLM to analyse latest logs and find the core problem in the reference application
+* Use Qwen-3.8-27b model to create an API which return the structed output
 
 ## 09-12-2026
 * Hello. Had a Gap but I wanted to continue this project at least to be working. So Here I am.
