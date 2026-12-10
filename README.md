@@ -28,7 +28,7 @@ Hydra consists of two main parts:
 * **Backend:** Python, Django, Django REST Framework
 * **Database:** PostgreSQL
 * **Containerization:** Docker, Docker Compose
-* **Observability:** OpenTelemetry, Prometheus, Grafana *(planned)*
+* **Observability:** OpenTelemetry, Prometheus, Grafana
 * **AI-assisted investigation:** LLM-based workflows *(planned)*
 
 ## Implementation Status
@@ -41,8 +41,8 @@ Hydra consists of two main parts:
 * [x] Dockerized reference application and PostgreSQL
 * [x] Automated database migrations during application startup
 * [x] Basic application health endpoint
-* [ ] Structured logging and distributed tracing
-* [ ] Metrics collection and dashboards
+* [x] Structured logging and distributed tracing
+* [x] Metrics collection and dashboards
 * [ ] Incident detection and investigation workflows
 * [ ] AI-assisted root cause analysis
 * [ ] Safe remediation and recovery verification

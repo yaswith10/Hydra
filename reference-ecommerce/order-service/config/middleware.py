@@ -27,7 +27,7 @@ class RequestIDMiddleware:
                 request.method,
                 request.path,
                 response.status_code,
-                request_duration
+                request_duration * 1000
             )
             response["X-Request-ID"] = request_id
             return response
