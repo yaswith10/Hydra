@@ -1,11 +1,12 @@
 import subprocess
 
-def fetch_latest_logs(lines=10):
+def fetch_latest_logs(lines=10, docker_container_name="reference-ecommerce-order-service-1"):
+    """Fetches the Latest Logs from a running Docker Container"""
     result = subprocess.run(
         [
             "docker", "logs",
             "--tail", str(lines),
-            "reference-ecommerce-order-service-1"
+            docker_container_name
         ],
         capture_output=True,
         text=True,
@@ -13,6 +14,6 @@ def fetch_latest_logs(lines=10):
     )
 
     if result.returncode != 0:
-        raise RuntimeError(result.stderr)
+        return f"Runtime Error: {result.stderr}"
 
     return result.stdout + result.stderr

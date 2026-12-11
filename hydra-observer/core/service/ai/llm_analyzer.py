@@ -1,11 +1,13 @@
 from langchain_groq import ChatGroq
 from .llm import structured_model
 from .log_fetcher import fetch_latest_logs
+from .metrics_fetcher import fetch_latest_metrics
 
 def analyze_logs():
     """Core Service to analyze recent logs and metrics using LLM"""
     logs = fetch_latest_logs(10)
-    print("Latest Logs:", logs)
+    metrics = fetch_latest_metrics()
+    print("Latest Metrics:", metrics)
     response = structured_model.invoke([
         {
             "role" : "system",
@@ -37,8 +39,8 @@ def analyze_logs():
         },
         {
             "role" : "user",
-            "content" : f"Here are the Latest Logs\n{logs}"
-        }
+            "content" : f"Latest Application Logs:{logs} \n\nLatest Prometheus Metrics:{metrics}"
+        },
     ])
     
     return response

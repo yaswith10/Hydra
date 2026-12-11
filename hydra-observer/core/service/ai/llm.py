@@ -1,6 +1,6 @@
 from langchain_groq import ChatGroq
 from dotenv import load_dotenv
-from .schema import AnalysisResult
+from ..schema import AnalysisResult
 
 load_dotenv()
 
