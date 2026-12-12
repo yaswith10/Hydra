@@ -3,10 +3,10 @@ from .llm import structured_model
 from .log_fetcher import fetch_latest_logs
 from .metrics_fetcher import fetch_latest_metrics
 
-def analyze_logs():
-    """Core Service to analyze recent logs and metrics using LLM"""
-    logs = fetch_latest_logs(10)
-    metrics = fetch_latest_metrics()
+def analyze_logs(application):
+    """Core Service to analyze recent logs and metrics using LLM for a specific application"""
+    logs = fetch_latest_logs(application, 10)
+    metrics = fetch_latest_metrics(application)
     print("Latest Metrics:", metrics)
     response = structured_model.invoke([
         {

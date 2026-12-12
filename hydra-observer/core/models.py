@@ -8,18 +8,9 @@ class Application(models.Model):
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at= models.DateTimeField(auto_now=True)
 
-class ApplicationConfig(models.Model):
-
-    application = models.OneToOneField(
-        Application,
-        on_delete=models.CASCADE,
-        related_name="config"
-    )
-
-    docker_container_name = models.CharField(max_length=200)
-    prometheus_url = models.URLField()
-    
-    updated_at = models.DateTimeField(auto_now=True)
+    # Config Details
+    docker_container_name = models.CharField(max_length=200, blank=True, default="")
+    prometheus_url = models.URLField(blank=True, null=True)
 
 
 

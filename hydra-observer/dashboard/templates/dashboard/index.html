@@ -1,0 +1,8 @@
+<h1> Hydra Dashboard </h1>
+
+{% for application in applications %}
+    <div>
+        <h3> {{ application.name }} </h3>
+        <p> {{ application.description }} </p>
+    </div>
+{% endfor %}

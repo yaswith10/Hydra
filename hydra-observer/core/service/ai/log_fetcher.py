@@ -1,7 +1,10 @@
 import subprocess
 
-def fetch_latest_logs(lines=10, docker_container_name="reference-ecommerce-order-service-1"):
+def fetch_latest_logs(application, lines=10):
     """Fetches the Latest Logs from a running Docker Container"""
+    docker_container_name = application.docker_container_name
+    if(docker_container_name == ""):
+        return "Docker configuration is not set for this Application"
     result = subprocess.run(
         [
             "docker", "logs",
