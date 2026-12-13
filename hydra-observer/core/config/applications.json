@@ -1,0 +1,9 @@
+{
+    "config" : {
+        "name" : null,
+        "docker_container" : null,
+        "prometheus_url" : null,
+        "log_lines" : 0,
+        "metrics_enabled" : false
+    }
+}

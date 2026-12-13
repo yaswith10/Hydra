@@ -2,6 +2,15 @@
 
 This document records Hydra's day-to-day engineering progress, implementation decisions, debugging work, and planned improvements. Entries are organized by development date.
 
+## 12-12-2026
+* created Application class which helped segregate each application and each application is configurable
+* Created a dashboard to monitor and get every application
+* Created .env.example so that user can self hostapplications
+
+## 11-12-2026
+* Today I have fetched the metric logs and passed the data to LLM
+* Seperating Config Files according to each applicaiton instead of Hardcoded Values
+
 ## 10-12-2026
 * Today used LLM to analyse latest logs and find the core problem in the reference application
 * Use Qwen-3.8-27b model to create an API which return the structed output
